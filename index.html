@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelana - Pakaian santai untuk sehari-hari</title>
+  <meta name="description" content="Pakaian santai: kemeja, kaos, jaket, celana, dan aksesori dalam banyak pilihan warna.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="logo" href="#top">Melissa</a>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="#koleksi">Koleksi</a><a href="#tentang">Tentang</a><a href="#pesan-cara">Cara Pesan</a><a href="#kontak">Kontak</a>
+    </nav>
+    <button class="bagbtn" id="openBag" aria-label="Buka tas belanja">Tas <b id="count">0</b></button>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">Menu</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="copy">
+        <h1>Santai, rapi, dan siap dipakai ke mana saja.</h1>
+        <p>Bahan adem dan nyaman, potongan sederhana, dengan pilihan warna lengkap untuk dipadukan sesukamu.</p>
+        <div class="actions"><a class="btn" href="#koleksi">Belanja sekarang</a><a class="link" href="#pesan-cara">Cara pesan</a></div>
+      </div>
+      <div class="photo" id="heroArt"><img src="c:\Users\User\Downloads\WhatsApp Image 2026-12-11 at 01.00.06.jpeg" alt="Koleksi pakaian Kelana" data-nama="Kelana" data-online="https://loremflickr.com/900/1100/fashion,clothing?lock=7"></div>
+    </section>
+
+    <section class="notes wrap">
+      <p><b>Bahan pilihan</b>Katun, linen, dan denim yang adem.</p>
+      <p><b>Gratis ongkir</b>Untuk pembelian di atas Rp 1.000.000.</p>
+      <p><b>Tukar ukuran</b>Gratis dalam 7 hari setelah barang diterima.</p>
+    </section>
+
+    <section id="koleksi" class="wrap">
+      <h2>Koleksi</h2>
+      <div class="tools">
+        <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+        <input id="cari" type="search" placeholder="Cari pakaian" aria-label="Cari pakaian">
+        <select id="urut" aria-label="Urutkan"><option value="">Urutkan</option><option value="murah">Harga terendah</option><option value="mahal">Harga tertinggi</option></select>
+      </div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <section id="tentang" class="about">
+      <div class="wrap two">
+        <h2>Pakaian yang enak dipakai, bukan sekadar dilihat.</h2>
+        <div>
+          <p>Kelana menghadirkan pakaian dengan desain sederhana, nyaman, dan mudah dipadukan untuk berbagai kesempatan. Kami mengutamakan model yang timeless agar tetap menarik dan tidak mudah ketinggalan tren.</p>
+          <p>Setiap model tersedia dalam berbagai pilihan warna dan ukuran, sehingga kamu bisa memilih sesuai selera dan kebutuhan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pesan-cara" class="wrap">
+      <h2>Cara Pesan</h2>
+      <div class="notes">
+        <p><b>1. Pilih pakaian</b>Tentukan warna dan ukuran, lalu tambahkan ke tas.</p>
+        <p><b>2. Buka tas</b>Periksa jumlah barang dan total harga.</p>
+        <p><b>3. Kirim lewat WhatsApp</b>Tekan tombol pesan, lalu kirim rinciannya ke kami.</p>
+      </div>
+    </section>
+
+    <section id="kontak" class="wrap contact">
+      <h2>Ada pertanyaan?</h2>
+      <p>Tulis pesanmu, lalu kirim lewat WhatsApp.</p>
+      <form id="form">
+        <input id="nama" placeholder="Nama" required>
+        <input id="email" type="email" placeholder="Email" required>
+        <textarea id="pesan" rows="4" placeholder="Pesan" required></textarea>
+        <button class="btn">Kirim lewat WhatsApp</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="logo">Melissa</div><p>&copy; 2026 Melissa. Semua hak dilindungi.</p></footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Tas belanja" aria-hidden="true">
+    <div class="drawerhead"><h3>Tas belanja</h3><button id="closeBag" aria-label="Tutup tas">&times;</button></div>
+    <ul id="items"></ul>
+    <div class="total"><span>Total</span><strong id="total">Rp 0</strong></div>
+    <button class="btn full" id="checkout">Pesan lewat WhatsApp</button>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
